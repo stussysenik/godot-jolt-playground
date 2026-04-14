@@ -1,0 +1,35 @@
+# Godot 4+ build/import cache
+.godot/
+.import/
+
+# Godot export artifacts
+export.cfg
+export_presets.cfg
+
+# Android/iOS build artifacts
+android/
+ios/
+
+# Auto-generated translation binaries
+*.translation
+
+# C# / Mono (if ever added)
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
