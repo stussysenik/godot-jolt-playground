@@ -1,0 +1,54 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/main_menu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_menu")
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.06, 0.06, 0.1, 1)
+
+[node name="Center" type="CenterContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+custom_minimum_size = Vector2(420, 0)
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Center/VBox"]
+text = "SLAP · KICK · BREAK"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 72
+theme_override_colors/font_color = Color(0.95, 0.25, 0.35, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+
+[node name="Subtitle" type="Label" parent="Center/VBox"]
+text = "a godot + jolt playground"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.55, 0.55, 0.65, 1)
+
+[node name="Spacer1" type="Control" parent="Center/VBox"]
+custom_minimum_size = Vector2(0, 32)
+
+[node name="StartButton" type="Button" parent="Center/VBox"]
+text = "START"
+custom_minimum_size = Vector2(340, 60)
+theme_override_font_sizes/font_size = 28
+
+[node name="QuitButton" type="Button" parent="Center/VBox"]
+text = "QUIT"
+custom_minimum_size = Vector2(340, 60)
+theme_override_font_sizes/font_size = 28
+
+[node name="Hint" type="Label" parent="Center/VBox"]
+text = "A/D move · J slap · K kick · Space jump · Esc pause"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.4, 0.4, 0.5, 1)
